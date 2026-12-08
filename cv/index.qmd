@@ -107,8 +107,8 @@ data pipelines, transforming complex data sets and creating data-centred user ap
 Projects include:
     - Analysis of general ledger and financial statement data.
     - Development of custom RAG agent for internal document summarisation.
-    - Development of ETL pipelines using Azure services to extract, normalise and load external email data into a SQL database server hosted on an Azure VM.
-    - Development of internal R package to streamline Microsoft Graph API and SQL database interactions.
+    - Development of ETL pipelines on Azure platforms to extract, normalise and load external email data into a SQL database server hosted on an Azure VM.
+    - Development of internal R packages to standardise analysis of tabular data, streamline Microsoft Graph API communication, and simplify SQL database interactions from R.
     - Creation of interactive data applications for automation of specific business processes.
 - I use Git for version control and developing automated pipelines for maintaining
 code by adhering to continuous integration (CI) and continuous development (CD)
@@ -129,7 +129,7 @@ programming.
 ```{=typst}
 #justified_header("Senior Bioinformatics Developer", "2023-2025")
 ```
-- I contributed to a codebase of over 20 bioinformatic packages typically using R, SQL, Python and JavaScript.
+- I contributed to a codebase of over 20 bioinformatic packages typically using R, SQL, Python, JavaScript and NextFlow.
 - I was responsible for ensuring reproducibility of statistical analyses using
 tools such as Docker.
 - I scoped development projects to improve and automate bioinformatic analyses.
