@@ -9,14 +9,13 @@ page-layout: full
 **Motivation**
 
 The idea of `HealthDataScotland` arose when I found myself moving address and
-trying to find GP practices in my local area. My first thought was to create an
+trying to find a new GP practice in my local area. My first thought was to create an
 interactive dashboard that allowed users to view GP practices in their local
 area and obtain their contact details. However, this idea expanded to make an
 more generic application that presented locations of different types of health
-care centre. I underwent a process of trying to identify which public data sets
-containing this data were available and then trying to design an object-oriented
-R package that was able to handle different health care centres and present
-their data in an appropriate manner.
+care centre. I underwent a process of trying to identify what public data sets
+were available and then designing an R package that was able to handle
+different health care centres and present their data in an appropriate manner.
 
 **Output**
 
@@ -54,23 +53,22 @@ in Scotland are delivering their services. I had previously completed an R
 project analysing this data set (see
 [LGBF](https://github.com/jsleight1/LGBF){target="_blank"}). However a key
 motivation for this new project was that I wanted to improve my skills in
-developing packages with Python. The LGBF is publicly available and provides
+developing web applications with Python. The LGBF is publicly available and provides
 some interesting insights into the performance of Scottish local authorities.
-Therefore, I thought this would be a good data set to gain experience using
-[Shiny for Python](https://shiny.posit.co/py/){target="_blank"} and developing
-python packages using the [uv](https://docs.astral.sh/uv/){target="_blank"}
-Python package manager.
+Therefore, I thought this would be a good data set to use to build a Python web
+application.
 
 **Output**
 
-`LGBFScotland` is a Python package containing functionality to extract,
-transform and load LGBF data, and present this as an interactive Python shiny
-application.
+`LGBFScotland` is a Python package, developed using the
+[uv](https://docs.astral.sh/uv/){target="_blank"} Python package manager, that
+containing functionality to extract, transform and load LGBF data, and present
+this as an interactive Shiny for Python web application.
 
 The shiny application is hosted using the Azure container app service with a
 custom domain name. The data underlying the application is stored using the
 Azure blob service and the ETL process is performed periodically using a
-GitHub action.
+Azure container job.
 
 **Please note the container is not always running and may take a few moments to
 load**
@@ -81,7 +79,7 @@ load**
 
 **Motivation**
 
-In 2020 the UK had been placed into lockdown due to the ongoing COVID-19
+In 2020 the UK had been placed into lock down due to the ongoing COVID-19
 pandemic. Like most people I suddenly had some free time of my hands and wanted
 to try and do something productive. I was relatively new to coding in R and had
 never made an R shiny application before. I knew that the Scottish COVID-19
