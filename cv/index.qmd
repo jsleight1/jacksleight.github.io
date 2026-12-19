@@ -57,7 +57,7 @@ data pipelines, transforming complex data sets and creating data-centred user ap
 ### Data science
 - Tidyverse, Tidymodels
 - Quarto, RMarkdown
-- Shiny, Plotly, Bslib, DT
+- Shiny, Plotly, Bslib, Datatables
 - Numpy, Pandas, Matplotlib, Seaborn
 :::
 
@@ -67,9 +67,9 @@ data pipelines, transforming complex data sets and creating data-centred user ap
 
 ::: {.column width="50%"}
 ### Engineering
-- Azure: SQL, Blob storage, Virtual Machines, Container apps, App service, OpenAI, Entra ID
-- R: devtools, testthat, covr
-- Python: uv, poetry, pytest, coverage
+- Azure: SQL, Storage, Virtual machines, Container apps, App service, OpenAI, Entra ID, 
+- R: Devtools, Testthat, Covr
+- Python: Uv, Poetry, Pytest, Coverage
 - Git
 - Docker
 - CI/CD
@@ -106,9 +106,9 @@ data pipelines, transforming complex data sets and creating data-centred user ap
 - I design and maintain data applications typically using R, SQL and Python.
 Projects include:
     - Analysis of general ledger and financial statement data.
-    - Development of custom RAG agent for internal document summarisation.
+    - Development of custom RAG AI application for internal document summarisation.
     - Development of ETL pipelines on Azure platforms to extract, normalise and load external email data into a SQL database server hosted on an Azure VM.
-    - Development of internal R packages to standardise analysis of tabular data, streamline Microsoft Graph API communication, and simplify SQL database interactions from R.
+    - Development of internal R packages to standardise analysis of tabular data, streamline Microsoft Graph API communication, and simplify database interactions from R.
     - Creation of interactive data applications for automation of specific business processes.
 - I use Git for version control and developing automated pipelines for maintaining
 code by adhering to continuous integration (CI) and continuous development (CD)
