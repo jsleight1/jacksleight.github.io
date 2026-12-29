@@ -110,9 +110,7 @@ Projects include:
     - Development of ETL pipelines on Azure platforms to extract, normalise and load external email data into a SQL database server hosted on an Azure VM.
     - Development of internal R packages to standardise analysis of tabular data, streamline Microsoft Graph API communication, and simplify database interactions from R.
     - Creation of interactive data applications for automation of specific business processes.
-- I use Git for version control and developing automated pipelines for maintaining
-code by adhering to continuous integration (CI) and continuous development (CD)
-practices.
+- I use Git for version control and Github actions for developing automated continuous integration (CI) and continuous development (CD) pipelines.
 - I am involved in the maintenance of Azure and Posit infrastructure for developing
 and hosting applications.
 - I lead the development of best practice guidance documentation for R and Python
