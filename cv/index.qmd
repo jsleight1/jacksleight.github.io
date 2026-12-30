@@ -67,7 +67,7 @@ data pipelines, transforming complex data sets and creating data-centred user ap
 
 ::: {.column width="50%"}
 ### Engineering
-- Azure: SQL, Storage, Virtual machines, Container apps, App service, OpenAI, Entra ID, 
+- Microsoft Azure: AZ-900 and DP-900 certified.
 - R: Devtools, Testthat, Covr
 - Python: Uv, Poetry, Pytest, Coverage
 - Git
@@ -214,6 +214,7 @@ academic performance.
 ```
 
 ## Training and teaching
+- 2027 – I obtained my certificate in Microsoft Azure Fundamentals (AZ-900).
 - 2026 – I obtained my certificate in Microsoft Azure Data Fundamentals (DP-900).
 - 2025 – I attended the Shiny in Production conference run by Jumping Rivers Ltd.
 - 2022 – I completed the Exploring Genetic Variation EMBI-EBL virtual course.
